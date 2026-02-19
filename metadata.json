@@ -1,0 +1,8 @@
+{
+  "name": "IRIS AI Interface",
+  "description": "A consciousness-mimicking conversational intelligence powered by Gemini 2.5 Native Audio. Modern, Gen Z-aligned, and socially fluent.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
